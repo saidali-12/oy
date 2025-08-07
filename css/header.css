@@ -1,0 +1,37 @@
+.header-box{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.header-boxcha{
+    display: flex;
+    justify-content: space-between;
+    gap: 70px;
+    align-items: center;
+}
+
+.sign-but{
+    border: none;
+    width: 130px;
+    height: 60px;
+    text-align: center;
+    font-size: 20px;
+    line-height: 100%;
+    border-radius: 10px;
+    background-color:rgb(255, 181, 159) ;
+    color: white;
+
+    &:hover{
+        background-color:rgb(252, 82, 30) ;
+        color: white;
+    }
+}
+.rasme{
+    margin-top: 15px;
+}
+.sign-butn{
+   &:hover{
+        background-color:rgba(255, 104, 56, 1) ;
+        color: white;
+    } 
+}
